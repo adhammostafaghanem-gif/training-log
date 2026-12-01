@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #111512;
+    --bg-secondary: #1B211C;
+    --bg-card: #202920;
+    --olive-primary: #687653;
+    --olive-light: #A3B18A;
+    --sand-accent: #C2B28A;
+    --text-main: #E5E8DF;
+    --text-muted: #858D80;
+    --status-success: #8CA477;
+    --status-warning: #C2A36B;
+    --status-danger: #B96D63;
+  }
+
+  html {
+    background-color: #111512;
+    color: #E5E8DF;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #111512;
+    color: #E5E8DF;
+    margin: 0;
+    min-height: 100vh;
+  }
+}
+
+.font-display {
+  font-family: "Barlow Condensed", "Plus Jakarta Sans", sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111512;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2C362C;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #687653;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
